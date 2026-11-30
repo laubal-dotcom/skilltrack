@@ -17,7 +17,7 @@ insert into auth.users (
   crypt('ChangeMe123!', gen_salt('bf')), now(),
   '', now(), '', null, '', '', null,
   now(), '{"provider":"email","providers":["email"]}'::jsonb,
-  '{"full_name":"Alya Rahmawati","portfolio_slug":"alya-rahmawati"}'::jsonb,
+  '{"full_name":"Muhammad Iqbal Tawakal","portfolio_slug":"muhammad-iqbal-tawakal"}'::jsonb,
   false, null, null, '', '', null, '', 0,
   null, '', null, false, null, now(), now()
 ) on conflict (id) do nothing;
@@ -36,10 +36,10 @@ insert into public.profiles (
   email, portfolio_slug, github_url, linkedin_url, website, is_published
 ) values (
   '00000000-0000-0000-0000-000000000002'::uuid,
-  'Alya Rahmawati', 'SMK Negeri 8 Jakarta', 'Kelas XII RPL 2', 'student',
+  'Muhammad Iqbal Tawakal', 'SMK Negeri 8 Jakarta', 'Kelas XII RPL 2', 'student',
   'Siswa Rekayasa Perangkat Lunak yang antusias membangun produk digital, data, dan pengalaman belajar terstruktur.',
   'Full-Stack Web Developer', 'Jakarta, Indonesia', 'student.demo@skilltrack.local',
-  'alya-rahmawati', 'https://github.com/example-alya', 'https://linkedin.com/in/example-alya',
+  'muhammad-iqbal-tawakal', 'https://github.com/example-iqbal', 'https://linkedin.com/in/example-iqbal',
   null, true
 ) on conflict (id) do update set is_published = excluded.is_published;
 

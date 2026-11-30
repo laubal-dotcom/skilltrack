@@ -66,6 +66,10 @@ Role admin hanya dapat diberikan melalui database oleh operator yang dipercaya.
 
 ## Deployment
 
+**Production**: https://skilltrack-gold.vercel.app
+
+Project Vercel: `laubal/skilltrack` — sudah live dengan environment variables `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, dan `VITE_APP_URL` terkonfigurasi.
+
 ### GitHub
 
 ```bash
