@@ -33,3 +33,6 @@ Thumbs.db
 # Playwriter test artifacts
 .playwriter-scripts/
 preview.log
+.pw/
+*.png
+*.jpg
