@@ -29,3 +29,7 @@ Thumbs.db
 
 .vercel
 .env*
+
+# Playwriter test artifacts
+.playwriter-scripts/
+preview.log
