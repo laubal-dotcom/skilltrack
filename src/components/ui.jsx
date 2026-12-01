@@ -8,7 +8,7 @@ export function PageHeader({ eyebrow, title, description, action }) {
 }
 
 export function Card({ children, className = '' }) {
-  return <section className={`rounded-2xl border border-slate-200 bg-white shadow-sm ${className}`}>{children}</section>
+  return <section className={`min-w-0 rounded-2xl border border-slate-200 bg-white shadow-sm ${className}`}>{children}</section>
 }
 
 export function Badge({ children, tone = 'violet' }) {
